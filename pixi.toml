@@ -19,9 +19,10 @@ authors     = ["Thibault Poignonec <thibault.poignonec@gmail.com>"]
 patchelf = "*"
 
 [package.host-dependencies]
-ros-kilted-ament-cmake                = "*"
-ros-kilted-ament-cmake-python         = "*"
-ros-kilted-ament-cmake-vendor-package = "*"
+setuptools = "*"
+ros2-ament-cmake                = "*"
+ros2-ament-cmake-python         = "*"
+ros2-ament-cmake-vendor-package = "*"
 pkg-config                            = "*"
 git                                   = "*"
 make                                  = "*"
@@ -51,13 +52,12 @@ version = "*"
 [package.build.config]
 mode         = "pixi-native"
 build-type   = "ament_cmake"
-distro       = "kilted"
 build-number = 1
 
 [package.extra-dependencies.test]
-ros-dev-tools-meta                    = "*"
-ros-kilted-ament-cmake-python         = "*"
-ros-kilted-ament-cmake-vendor-package = "*"
+ros2-dev-tools-meta                    = "*"
+ros2-ament-cmake-python         = "*"
+ros2-ament-cmake-vendor-package = "*"
 pkg-config                            = "*"
 git                                   = "*"
 make                                  = "*"
