@@ -38,7 +38,7 @@ repos:
 
   # Python hooks
   - repo: https://github.com/asottile/pyupgrade
-    rev: v3.3.1
+    rev: v3.22.0
     hooks:
     -   id: pyupgrade
         args: [--py36-plus]
@@ -146,3 +146,7 @@ repos:
       - id: codespell
         args: ['--write-changes']
         exclude: CHANGELOG\.rst|(\.(svg|pyc)$|(^|/)pixi\.lock$)
+  - repo: https://github.com/greenroom-robotics/gremlin-lints
+    rev: v0.1.1
+    hooks:
+      - id: no-ros-distro-pixi-deps

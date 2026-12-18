@@ -2,7 +2,7 @@
 name = "acados_vendor_ros2"
 channels = [
   "az://stgrcondachannel.blob.core.windows.net/general",
-  "https://prefix.dev/robostack-kilted",
+  "https://prefix.dev/robostack-lyrical",
   "https://prefix.dev/conda-forge",
 ]
 platforms = ["linux-64", "linux-aarch64"]
@@ -37,7 +37,7 @@ scipy           = "*"
 casadi          = "*"
 make            = "*"
 cmake           = "*"
-c-compiler      = "*"
+gcc             = "*"
 matplotlib-base = "*"
 deprecated      = "*"
 
@@ -52,7 +52,7 @@ version = "*"
 [package.build.config]
 mode         = "pixi-native"
 build-type   = "ament_cmake"
-build-number = 2
+build-number = 3
 
 [package.extra-dependencies.test]
 ros2-dev-tools-meta                    = "*"

@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.10)
+cmake_minimum_required(VERSION 3.30)
 project(acados_vendor_ros2)
 
 set(ACADOS_VERSION "0.5.2")
